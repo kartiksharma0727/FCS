@@ -1,0 +1,2 @@
+Experiment No. 8
+Aim: To practise file creation, copying, renaming, viewing and safe cleanup in a separate folder.

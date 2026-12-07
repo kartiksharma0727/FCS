@@ -1,0 +1,2 @@
+Experiment No. 5
+Aim: To create a child process with fork, replace its program with exec, and make the parent wait for the child to finish.

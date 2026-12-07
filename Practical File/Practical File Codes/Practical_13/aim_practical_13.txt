@@ -1,0 +1,2 @@
+Experiment No. 13
+Aim: To inspect CPU activity, memory, disk statistics and running processes with Linux monitoring commands.

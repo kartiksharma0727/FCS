@@ -1,0 +1,2 @@
+Experiment No. 3
+Aim: To create nested directories, compare logical and physical paths, and remove empty directories.

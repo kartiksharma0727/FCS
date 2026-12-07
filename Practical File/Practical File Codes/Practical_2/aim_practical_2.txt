@@ -1,0 +1,2 @@
+Experiment No. 2
+Aim: To move around the Linux file system, create and manage files, view text, and find command information.

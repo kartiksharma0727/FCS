@@ -1,0 +1,2 @@
+Experiment No. 1
+Aim: To set up an Ubuntu environment, compile and run C programs, check file timestamps, and use make to build a multi-file calculator.

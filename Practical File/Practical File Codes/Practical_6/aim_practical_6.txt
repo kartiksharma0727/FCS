@@ -1,0 +1,2 @@
+Experiment No. 6
+Aim: To read system memory statistics and observe heap growth, memory allocation and demand paging in C.

@@ -1,0 +1,2 @@
+Experiment No. 10
+Aim: To compare IaaS, PaaS and SaaS, identify common cloud deployment models, and run a basic Linux activity in an authorized cloud terminal.

@@ -1,0 +1,2 @@
+Experiment No. 7
+Aim: To create a local Git repository, stage files, commit changes, inspect differences and view commit history.

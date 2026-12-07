@@ -1,0 +1,2 @@
+Experiment No. 4
+Aim: To identify the current user and terminal, inspect basic system information, and open command help safely.
